@@ -1,0 +1,49 @@
+# config/labels_taxonomy.yaml
+
+emotions:
+  - stressed
+  - happy
+  - sad
+  - in_love
+  - loving
+  - funny
+  - laughing
+  - angry
+  - anxious
+  - scared
+  - irritated
+  - frustrated
+  - stage_fright
+  - anticipation
+  - excited
+
+physical_states:
+  - tired
+  - hungry
+  - post_shower
+  - post_workout
+  - pre_workout
+  - physical_exertion
+
+activities:
+  - job_interview
+  - on_a_date
+  - sleeping
+  - studying
+  - watching_tv
+  - resting
+  - cooking
+  - walking
+  - doctor_visit
+  - flying
+  - riding_motorcycle
+  - driving_car
+  - family_visit
+  - traveling
+  - abroad
+  - party
+
+environments:
+  - shopping_mall
+  - quiet_place
+  - noisy_place
